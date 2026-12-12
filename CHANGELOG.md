@@ -1,3 +1,14 @@
+## [5.1.3](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/compare/5.1.2...5.1.3) (2026-12-12)
+
+### Dependency updates
+
+* **core-deps:** update gradle to v9.9.4 ([#658](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/658)) ([b5ee9f9](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/b5ee9f9e72e60b5c548ce8a07ec24aa3957443b2))
+* **deps:** update dependency io.github.andreabrighi:conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin to v2.0.26 ([#652](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/652)) ([0619c79](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/0619c79577d32dbdf8898cd91e73b8431d97dfb5))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#657](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/657)) ([79bc810](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/79bc810f94baf1e28b3af4a1f1cda3b8b35c8ea5))
+* **deps:** update gitsemver to v7.3.7 ([#653](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/653)) ([559b1f3](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/559b1f3dbf7383fb314f52781c057d999e5753c2))
+* **deps:** update node.js to 26.14 ([#656](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/656)) ([ca3b793](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/ca3b793f16b6eb2d52042c47057d7131954b6194))
+* **deps:** update plugin publishoncentral to v9.3.4 ([#654](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/654)) ([dfe85ae](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/dfe85ae63da1afbf5e1928221b642c7f8d79a5cd))
+
 ## [5.1.2](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/compare/5.1.1...5.1.2) (2026-11-28)
 
 ### Dependency updates
