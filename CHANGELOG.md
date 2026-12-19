@@ -1,3 +1,20 @@
+## [5.1.4](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/compare/5.1.3...5.1.4) (2026-12-19)
+
+### Dependency updates
+
+* **deps:** update dependency io.github.andreabrighi:conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin to v2.0.27 ([#664](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/664)) ([3cc8211](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/3cc821178158f5ec608033d8582e2081ecd96743))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([#663](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/663)) ([78e03f5](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/78e03f55cd9291f03ff12636af4fe55bc8c0e1c7))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.163 ([#665](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/665)) ([f794833](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/f794833be1ccf5be063808834338ecda7c4fce80))
+* **deps:** update gitsemver to v7.3.9 ([#666](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/666)) ([6b5c313](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/6b5c31327f1f1613099187e4359f31f94b58f5b0))
+* **deps:** update node.js to 26.15 ([#662](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/662)) ([935dbfd](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/935dbfd293f63c1ad8b8540a950c4ae41b339399))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#659](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/659)) ([0414e75](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/0414e75db97f4eb22735bb6d186b2da48b344254))
+* **deps:** update plugin multijvmtesting to v4.5.16 ([#660](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/660)) ([191774a](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/191774af338d275e481fba9d94ba819c12a4b7fc))
+* **deps:** update plugin publishoncentral to v9.3.6 ([#661](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/661)) ([05dabb7](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/05dabb74994aca1ebf641bdd2e85010c9e98c4f7))
+
+### Documentation
+
+* **deps:** update dependency org.jetbrains.dokka to v2.3.1 ([#667](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/issues/667)) ([76e6686](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/commit/76e6686b02b200d83cc83a5ef339b98785eac3ad))
+
 ## [5.1.3](https://github.com/AndreaBrighi/Gradle-Git-Sensitive-Semantic-Versioning-Plugin-for-Android/compare/5.1.2...5.1.3) (2026-12-12)
 
 ### Dependency updates
